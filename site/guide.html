@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guide · Flux</title>
+<meta name="description" content="Installer Flux, ajouter une caméra, configurer les alertes et relier FluxLite.">
+<meta name="theme-color" content="#0A1220">
+<meta property="og:title" content="Guide · Flux">
+<meta property="og:description" content="Installer Flux, ajouter une caméra, configurer les alertes et relier FluxLite.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://daoakashi.github.io/flux-web/guide.html">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preload" href="assets/polices/chakra-petch-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="sr" href="#contenu">Aller au contenu</a>
+<header class="entete"><div class="conteneur">
+<a class="marque" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#2F7BFF"/><stop offset="1" stop-color="#1D4ED8"/></linearGradient></defs>
+<rect width="24" height="24" rx="7" fill="url(#lg)"/>
+<g fill="none" stroke-width="1.9" stroke-linecap="round"><path d="M5 9c2.3-2 4.7-2 7 0s4.7 2 7 0" stroke="#fff"/>
+<path d="M5 13c2.3-2 4.7-2 7 0s4.7 2 7 0" stroke="#B9D3FF"/><path d="M5 17c2.3-2 4.7-2 7 0s4.7 2 7 0" stroke="#22D3EE"/></g></svg>Flux</a>
+<button class="burger" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav class="nav" id="nav" aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="fonctionnalites.html">Fonctionnalités</a><a href="fluxlite.html">FluxLite</a><a href="remote.html">Flux Remote</a><a href="guide.html" aria-current="page">Guide</a><a href="nouveautes.html">Nouveautés</a><a href="a-propos.html">À propos</a>
+<a class="btn btn-plein" href="telecharger.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5V15M7.5 10.5 12 15l4.5-4.5M4.5 19.5h15"/></svg>Télécharger</a></nav>
+</div></header>
+<main id="contenu">
+
+<section class="page-tete"><div class="conteneur">
+<h1>Guide</h1>
+<p class="lede">De l’installation à la première alerte sur votre téléphone.</p>
+</div></section>
+<section class="section" style="padding-top:8px"><div class="conteneur colonnes">
+<nav class="sommaire" aria-label="Sommaire du guide">
+<a href="#windows">Installer sur Windows</a><a href="#linux">Installer sur Linux</a><a href="#camera">Ajouter une caméra</a>
+<a href="#alertes">Configurer les alertes</a><a href="#fluxlite">Relier FluxLite</a><a href="#remote">Flux Remote</a><a href="#distance">Accès hors du site</a>
+<a href="#maj">Mises à jour</a><a href="#faq">Questions fréquentes</a></nav>
+<div class="prose">
+<h2 id="windows" style="margin-top:0">Installer sur Windows</h2>
+<ol>
+<li>Téléchargez Flux depuis la page <a href="telecharger.html">Télécharger</a> et décompressez l’archive dans un dossier à vous, par exemple <code>Documents\Flux</code>.</li>
+<li>Double-cliquez sur <code>installer.bat</code>. Il installe Python, Microsoft Visual C++, PyTorch, les dépendances et les modèles, puis crée un raccourci sur le bureau. Comptez 10 à 20 minutes.</li>
+<li>Acceptez les autorisations de Windows quand elles apparaissent.</li>
+<li>Lancez Flux avec le raccourci du bureau.</li>
+</ol>
+<h2 id="linux">Installer sur Linux</h2>
+<p>Linux Mint, Ubuntu et Debian. Ouvrez un terminal dans le dossier décompressé et tapez <code>bash installer.sh</code>. L’installateur crée une icône dans le menu et propose le démarrage automatique, utile pour un mini-PC dédié.</p>
+<h2 id="camera">Ajouter une caméra</h2>
+<ol>
+<li>Page <strong>Caméras</strong>, bouton <strong>Ajouter</strong>.</li>
+<li>Choisissez <strong>Caméra ONVIF</strong> pour que Flux cherche les caméras du réseau, ou <strong>Caméra, fichier ou lien</strong> pour une adresse RTSP ou une webcam.</li>
+<li>Touchez <strong>Démarrer</strong>. Dessinez des zones sur l’image si vous voulez surveiller une porte ou une allée.</li>
+</ol>
+<div class="note info">La pastille <strong>Détection</strong> en haut de la page coupe l’analyse de toutes les caméras. Chaque caméra a aussi la sienne. Les images restent affichées, mais aucune alerte n’est envoyée.</div>
+<h2 id="alertes">Configurer les alertes</h2>
+<p>Dans <strong>Réglages › Alertes et mail</strong> et <strong>Réglages › Notifications</strong>, activez les canaux que vous voulez : mail, WhatsApp, Telegram, SMS, ntfy, Discord. Chaque canal a un bouton de test. Réglez le délai entre deux alertes pour ne pas être submergé.</p>
+<h2 id="fluxlite">Relier FluxLite</h2>
+<ol>
+<li>Dans Flux, ouvrez la page <strong>FluxLite</strong> et activez le serveur. Windows demande d’autoriser Flux dans le pare-feu : acceptez pour le réseau privé.</li>
+<li>Installez FluxLite sur le téléphone (<a href="telecharger.html#fluxlite">voir Télécharger</a>), puis touchez <strong>Scanner le QR code</strong>.</li>
+<li>Acceptez les conditions d’utilisation et créez votre compte.</li>
+<li>Dans Flux, onglet <strong>Comptes</strong>, validez le compte et rattachez-le à une entreprise. Dans l’onglet <strong>Entreprises</strong>, cochez les caméras visibles.</li>
+<li>Pour permettre le contrôle à distance, faites un clic droit sur le compte et choisissez <strong>Autoriser le pilotage à distance</strong>.</li>
+</ol>
+<h2 id="remote">Flux Remote sur un autre ordinateur</h2>
+<ol>
+<li>Téléchargez Flux Remote (<a href="telecharger.html#remote">Télécharger</a>) et décompressez-le dans un dossier à vous, par exemple <code>Documents\Flux Remote</code>. Évitez « Program Files » : Flux Remote doit pouvoir s’y mettre à jour.</li>
+<li>Lancez <code>FluxRemote</code> (ou, pour la version Python, d’abord <code>installer.bat</code> / <code>bash installer.sh</code>, puis <code>FluxRemote.bat</code> / <code>./FluxRemote.sh</code>). Si Windows affiche « Windows a protégé votre ordinateur », choisissez « Informations complémentaires » puis « Exécuter quand même ».</li>
+<li>Dans Flux, page <strong>FluxLite</strong>, cliquez sur <strong>Copier le lien pour Flux Remote</strong> et collez-le dans Flux Remote. Vous pouvez aussi saisir l’adresse, le port et la clé.</li>
+<li>Acceptez les conditions, connectez-vous avec votre compte FluxLite ou créez-en un, puis faites-le valider dans Flux.</li>
+</ol>
+<h2 id="distance">Accès hors du site</h2>
+<p>Sur le Wi-Fi du site, FluxLite et Flux Remote se connectent directement au PC Flux. Depuis la 4G ou un autre bâtiment, ils passent tout seuls par le <strong>relais Flux</strong> : rien à ouvrir dans la box, aucun VPN, le même QR code.</p>
+<ul>
+<li>Le PC Flux se connecte lui-même au relais (connexion sortante, acceptée par toutes les box, même en 4G) et prouve son identité avec sa clé.</li>
+<li>Les échanges restent chiffrés de bout en bout entre le téléphone et le PC Flux : le relais ne voit ni les images, ni les mots de passe, ni les alertes.</li>
+<li>Dans Flux, page <strong>FluxLite</strong>, la section <strong>Accès hors WiFi</strong> indique si le PC est joignable par Internet. Elle se désactive d’un clic.</li>
+</ul>
+<h2 id="maj">Mises à jour</h2>
+<p>Flux vérifie GitHub à chaque démarrage et propose la nouvelle version dans <strong>Réglages › Mises à jour</strong>. Vos réglages, votre base, vos modèles et la clé FluxLite ne sont jamais remplacés. FluxLite vérifie ce site à chaque ouverture et propose sa mise à jour dans l’onglet <strong>Compte</strong>.</p>
+
+<h2 id="faq">Questions fréquentes</h2>
+<details class="faq"><summary>Faut-il une carte graphique NVIDIA ?</summary><div>Non. Sans carte NVIDIA, Flux utilise le moteur OpenVINO, conçu pour les processeurs Intel et AMD. Choisissez alors les niveaux Rapide ou Équilibré.</div></details>
+<details class="faq"><summary>Mes images partent-elles sur Internet ?</summary><div>Non. L’analyse se fait sur le PC. Seules les alertes que vous configurez sont envoyées (mail, messageries, FluxLite), avec la photo si vous l’avez choisi.</div></details>
+<details class="faq"><summary>FluxLite ne trouve pas le serveur</summary><div>Vérifiez que le serveur est activé dans la page FluxLite de Flux et que Windows a autorisé Flux dans le pare-feu. Hors du site, vérifiez dans la même page que l’<strong>Accès hors WiFi</strong> est vert : voyez <a href="#distance">Accès hors du site</a>.</div></details>
+<details class="faq"><summary>« Ce serveur ne présente pas la bonne clé »</summary><div>FluxLite refuse de se connecter à un ordinateur qui n’est pas le vôtre. Si vous avez réinstallé Flux sans garder le dossier <code>fluxlite</code>, la clé a changé : dans FluxLite, Compte › Serveur › Changer de serveur, puis scannez le nouveau QR code.</div></details>
+<details class="faq"><summary>Je ne vois pas le bouton de contrôle à distance</summary><div>Il apparaît seulement pour les comptes autorisés, avec un PC Flux 0.9 ou plus récent. Demandez au responsable du PC d’activer « Autoriser le pilotage à distance » sur votre compte.</div></details>
+<details class="faq"><summary>Est-ce légal de filmer avec Flux ?</summary><div>Oui, dans le respect du RGPD et des règles de votre pays : informez les personnes filmées par un panneau, ne filmez pas au-delà de votre propriété et limitez la durée de conservation. En Belgique, déclarez vos caméras sur <a href="https://www.declarationcamera.be">declarationcamera.be</a>.</div></details>
+<details class="faq"><summary>Flux Remote se ferme quand je clique sur la croix ?</summary><div>Non : par défaut, il se range dans la zone de notification, près de l’horloge, pour continuer à recevoir les alertes. Pour le quitter, faites un clic droit sur son icône puis « Quitter ». Ce comportement se change dans Réglages.</div></details>
+<details class="faq"><summary>Combien coûte Flux ?</summary><div>Flux est gratuit pendant sa phase de développement. Les offres professionnelles arriveront avec la version 1.0.</div></details>
+</div>
+</div></section>
+
+</main>
+<footer class="pied-page"><div class="conteneur">
+<div><a class="marque" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#2F7BFF"/><stop offset="1" stop-color="#1D4ED8"/></linearGradient></defs>
+<rect width="24" height="24" rx="7" fill="url(#lg)"/>
+<g fill="none" stroke-width="1.9" stroke-linecap="round"><path d="M5 9c2.3-2 4.7-2 7 0s4.7 2 7 0" stroke="#fff"/>
+<path d="M5 13c2.3-2 4.7-2 7 0s4.7 2 7 0" stroke="#B9D3FF"/><path d="M5 17c2.3-2 4.7-2 7 0s4.7 2 7 0" stroke="#22D3EE"/></g></svg>Flux</a>
+<p style="margin-top:14px;max-width:24em">Surveillance vidéo intelligente qui tourne sur votre propre ordinateur, avec FluxLite pour les alertes sur téléphone.</p></div>
+<div><h3>Produit</h3><ul><li><a href="fonctionnalites.html">Fonctionnalités</a></li><li><a href="fluxlite.html">Application FluxLite</a></li>
+<li><a href="remote.html">Flux Remote pour PC</a></li><li><a href="telecharger.html">Télécharger</a></li>
+<li><a href="nouveautes.html">Nouveautés</a></li></ul></div>
+<div><h3>Aide</h3><ul><li><a href="guide.html">Guide d’installation</a></li><li><a href="guide.html#faq">Questions fréquentes</a></li>
+<li><a href="https://github.com/Daoakashi/Flux/issues">Signaler un problème</a></li></ul></div>
+<div><h3>Projet</h3><ul><li><a href="a-propos.html">À propos</a></li><li><a href="confidentialite.html">Confidentialité</a></li>
+<li><a href="https://github.com/Daoakashi/Flux">Flux sur GitHub</a></li><li><a href="https://github.com/Daoakashi/FluxLite">FluxLite sur GitHub</a></li>
+<li><a href="https://github.com/Daoakashi/FluxRemote">Flux Remote sur GitHub</a></li></ul></div>
+<div class="bas"><span>© <span data-annee>2026</span> Flux. Version de développement : les offres arriveront avec la version 1.0.</span>
+<span>Ce site n’utilise ni cookie ni traceur.</span></div>
+</div></footer>
+<script src="assets/site.js" defer></script>
+</body>
+</html>

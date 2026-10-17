@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fonctionnalités · Flux</title>
+<meta name="description" content="Détection des personnes, visages, véhicules et plaques, zones, alertes, vidéos des passages, murs vidéo.">
+<meta name="theme-color" content="#0A1220">
+<meta property="og:title" content="Fonctionnalités · Flux">
+<meta property="og:description" content="Détection des personnes, visages, véhicules et plaques, zones, alertes, vidéos des passages, murs vidéo.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://daoakashi.github.io/flux-web/fonctionnalites.html">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preload" href="assets/polices/chakra-petch-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="sr" href="#contenu">Aller au contenu</a>
+<header class="entete"><div class="conteneur">
+<a class="marque" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#2F7BFF"/><stop offset="1" stop-color="#1D4ED8"/></linearGradient></defs>
+<rect width="24" height="24" rx="7" fill="url(#lg)"/>
+<g fill="none" stroke-width="1.9" stroke-linecap="round"><path d="M5 9c2.3-2 4.7-2 7 0s4.7 2 7 0" stroke="#fff"/>
+<path d="M5 13c2.3-2 4.7-2 7 0s4.7 2 7 0" stroke="#B9D3FF"/><path d="M5 17c2.3-2 4.7-2 7 0s4.7 2 7 0" stroke="#22D3EE"/></g></svg>Flux</a>
+<button class="burger" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav class="nav" id="nav" aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="fonctionnalites.html" aria-current="page">Fonctionnalités</a><a href="fluxlite.html">FluxLite</a><a href="remote.html">Flux Remote</a><a href="guide.html">Guide</a><a href="nouveautes.html">Nouveautés</a><a href="a-propos.html">À propos</a>
+<a class="btn btn-plein" href="telecharger.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5V15M7.5 10.5 12 15l4.5-4.5M4.5 19.5h15"/></svg>Télécharger</a></nav>
+</div></header>
+<main id="contenu">
+
+<section class="page-tete"><div class="conteneur">
+<h1>Fonctionnalités</h1>
+<p class="lede">Tout ce que fait Flux aujourd’hui. Le logiciel est en version de développement : de nouvelles fonctions arrivent à chaque mise à jour.</p>
+</div></section>
+
+<section class="section" style="padding-top:24px"><div class="conteneur">
+<div class="intro"><h2>Détection</h2></div>
+<div class="legende">
+<article class="c-personne"><h3>Personnes et suivi</h3><p>Modèles YOLO26 et RT-DETR, au choix entre quatre niveaux : Rapide, Équilibré, Précis et Maximum. Chaque personne est suivie et comptée.</p></article>
+<article class="c-visage"><h3>Reconnaissance des visages</h3><p>Détecteur YuNet et comparaison SFace. Liste noire avec alerte prioritaire, création automatique des inconnus.</p></article>
+<article class="c-visage"><h3>Expressions</h3><p>L’expression de chaque visage, lissée d’une image à l’autre pour rester stable.</p></article>
+<article class="c-vehicule"><h3>Véhicules</h3><p>Voitures, camions, bus, motos et vélos, avec leur propre couleur de cadre.</p></article>
+<article class="c-zone"><h3>Lecture des plaques</h3><p>Les plaques sont lues et comparées à votre liste noire, avec ou sans tirets.</p></article>
+<article class="c-zone"><h3>Zones précises</h3><p>Autant de rectangles nommés que vous voulez par caméra. Les entrées, sorties et stationnements prolongés sont notés au journal.</p></article>
+<article class="c-accent"><h3>Basse lumière</h3><p>Éclaircissement automatique quand l’image est sombre, avec double analyse pour ne rien perdre.</p></article>
+<article class="c-accent"><h3>Interrupteur de détection</h3><p>Coupez l’analyse de toutes les caméras ou d’une seule : l’image reste visible, sans alerte. Aussi depuis FluxLite.</p></article>
+</div>
+</div></section>
+
+<section class="section"><div class="conteneur">
+<div class="intro"><h2>Alertes et preuves</h2></div>
+<div class="legende">
+<article class="c-succes"><h3>Partout où vous êtes</h3><p>FluxLite, mail, WhatsApp, Telegram, SMS, appel téléphonique, ntfy, Discord et webhook. Un délai anti-spam par caméra.</p></article>
+<article class="c-succes"><h3>Vidéos des passages</h3><p>Flux garde les dernières secondes en mémoire : chaque alerte produit une courte vidéo MP4 qui montre aussi ce qui s’est passé juste avant.</p></article>
+<article class="c-succes"><h3>Journal et catégories</h3><p>Toutes les actions classées, filtrables et exportables en CSV. Créez vos propres catégories et choisissez lesquelles déclenchent une notification.</p></article>
+</div>
+</div></section>
+
+<section class="section"><div class="conteneur">
+<div class="intro"><h2>Caméras et affichage</h2></div>
+<div class="legende">
+<article class="c-accent"><h3>Toutes les sources</h3><p>Caméras ONVIF trouvées automatiquement, RTSP, RTMP, webcams, fichiers vidéo et liens en ligne.</p></article>
+<article class="c-accent"><h3>Murs vidéo</h3><p>Groupes de caméras côte à côte, plein écran sur un moniteur dédié, et vignettes de zones agrandies.</p></article>
+<article class="c-accent"><h3>Lecteur vidéo</h3><p>Analysez après coup un enregistrement ou une vidéo en ligne avec la même détection.</p></article>
+</div>
+</div></section>
+
+<section class="section"><div class="conteneur">
+<div class="intro"><h2>Installation et matériel</h2></div>
+<div class="config">
+<div><h3>Avec une carte NVIDIA</h3><p>Tous les niveaux de scan, y compris Précis et Maximum, et de nombreuses caméras en même temps.</p></div>
+<div><h3>Sans carte graphique</h3><p>Mini-PC Intel ou AMD : moteur OpenVINO choisi automatiquement, analyse en veille quand rien ne bouge.</p></div>
+<div><h3>Mises à jour</h3><p>Flux vérifie les nouvelles versions au démarrage et les installe en gardant vos réglages, votre base et vos modèles.</p></div>
+</div>
+<div class="actions"><a class="btn btn-plein" href="telecharger.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5V15M7.5 10.5 12 15l4.5-4.5M4.5 19.5h15"/></svg>Télécharger Flux</a></div>
+</div></section>
+
+</main>
+<footer class="pied-page"><div class="conteneur">
+<div><a class="marque" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#2F7BFF"/><stop offset="1" stop-color="#1D4ED8"/></linearGradient></defs>
+<rect width="24" height="24" rx="7" fill="url(#lg)"/>
+<g fill="none" stroke-width="1.9" stroke-linecap="round"><path d="M5 9c2.3-2 4.7-2 7 0s4.7 2 7 0" stroke="#fff"/>
+<path d="M5 13c2.3-2 4.7-2 7 0s4.7 2 7 0" stroke="#B9D3FF"/><path d="M5 17c2.3-2 4.7-2 7 0s4.7 2 7 0" stroke="#22D3EE"/></g></svg>Flux</a>
+<p style="margin-top:14px;max-width:24em">Surveillance vidéo intelligente qui tourne sur votre propre ordinateur, avec FluxLite pour les alertes sur téléphone.</p></div>
+<div><h3>Produit</h3><ul><li><a href="fonctionnalites.html">Fonctionnalités</a></li><li><a href="fluxlite.html">Application FluxLite</a></li>
+<li><a href="remote.html">Flux Remote pour PC</a></li><li><a href="telecharger.html">Télécharger</a></li>
+<li><a href="nouveautes.html">Nouveautés</a></li></ul></div>
+<div><h3>Aide</h3><ul><li><a href="guide.html">Guide d’installation</a></li><li><a href="guide.html#faq">Questions fréquentes</a></li>
+<li><a href="https://github.com/Daoakashi/Flux/issues">Signaler un problème</a></li></ul></div>
+<div><h3>Projet</h3><ul><li><a href="a-propos.html">À propos</a></li><li><a href="confidentialite.html">Confidentialité</a></li>
+<li><a href="https://github.com/Daoakashi/Flux">Flux sur GitHub</a></li><li><a href="https://github.com/Daoakashi/FluxLite">FluxLite sur GitHub</a></li>
+<li><a href="https://github.com/Daoakashi/FluxRemote">Flux Remote sur GitHub</a></li></ul></div>
+<div class="bas"><span>© <span data-annee>2026</span> Flux. Version de développement : les offres arriveront avec la version 1.0.</span>
+<span>Ce site n’utilise ni cookie ni traceur.</span></div>
+</div></footer>
+<script src="assets/site.js" defer></script>
+</body>
+</html>

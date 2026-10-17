@@ -1,0 +1,8 @@
+{
+  "version": "0.0.0",
+  "notes": "Fichier remplacé automatiquement à chaque publication de Flux Remote (onglet Actions › Publier Flux Remote).",
+  "obligatoire": false,
+  "windows": {"url": "", "sha256": ""},
+  "linux": {"url": "", "sha256": ""},
+  "sources": {"url": "", "sha256": ""}
+}

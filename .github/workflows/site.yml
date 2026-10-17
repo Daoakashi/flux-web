@@ -1,0 +1,57 @@
+# Met le site en ligne sur GitHub Pages à chaque modification du dossier « site », et toutes les heures.
+# Ajoute les fichiers version.json des dernières versions publiées dans les dépôts Daoakashi/FluxLite et
+# Daoakashi/FluxRemote (lus par ces programmes pour leurs mises à jour). Ces dépôts peuvent aussi relancer ce robot
+# dès qu'une version sort (secret SITE_TOKEN de leur côté).
+name: Mettre le site en ligne
+
+on:
+  push:
+    branches: [main]
+    paths: ["site/**", ".github/workflows/site.yml"]
+  workflow_dispatch:
+  schedule:
+    - cron: "23 * * * *"   # toutes les heures : prend les nouvelles versions de FluxLite et de Flux Remote
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deployer:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploiement.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Ajouter les dernières versions de FluxLite et de Flux Remote
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for paire in "fluxlite Daoakashi/FluxLite" "remote Daoakashi/FluxRemote"; do
+            set -- $paire
+            dossier="$1"; depot="$2"
+            tag=$(gh release list --repo "$depot" --limit 50 --json tagName,createdAt,isDraft \
+              --jq '[.[] | select(.isDraft | not)] | sort_by(.createdAt) | last | .tagName // ""' 2>/dev/null || true)
+            if [ -n "$tag" ]; then
+              echo "Dernière version ($depot) : $tag"
+              mkdir -p "site/$dossier"
+              gh release download "$tag" --repo "$depot" --pattern version.json --dir "site/$dossier" --clobber \
+                || echo "::warning::version.json absent de $depot $tag : on garde l'ancien."
+            else
+              echo "Aucune version publiée dans $depot pour l'instant."
+            fi
+          done
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploiement
+        uses: actions/deploy-pages@v4
