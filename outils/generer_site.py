@@ -187,11 +187,13 @@ def page(fichier, titre, description, corps, script=True):
 <li><a href="remote.html">Flux Remote pour PC</a></li><li><a href="telecharger.html">Télécharger</a></li>
 <li><a href="nouveautes.html">Nouveautés</a></li></ul></div>
 <div><h3>Aide</h3><ul><li><a href="guide.html">Guide d’installation</a></li><li><a href="guide.html#faq">Questions fréquentes</a></li>
+<li><a href="mailto:dms.security.list@gmail.com?subject=Flux%20%C2%B7%20Feedback">Feedback par mail</a></li>
 <li><a href="{DEPOT_FLUX}/issues">Signaler un problème</a></li></ul></div>
 <div><h3>Projet</h3><ul><li><a href="a-propos.html">À propos</a></li><li><a href="confidentialite.html">Confidentialité</a></li>
+<li><a href="mentions-legales.html">Mentions légales</a></li>
 <li><a href="{DEPOT_FLUX}">Flux sur GitHub</a></li><li><a href="https://github.com/Daoakashi/FluxLite">FluxLite sur GitHub</a></li>
 <li><a href="https://github.com/Daoakashi/FluxRemote">Flux Remote sur GitHub</a></li></ul></div>
-<div class="bas"><span>© <span data-annee>2026</span> Flux. Version de développement : les offres arriveront avec la version 1.0.</span>
+<div class="bas"><span>© <span data-annee>2026</span> DMS Security · Flux est un logiciel libre (GNU AGPL-3.0), développé avec l’aide d’outils d’intelligence artificielle. Version de développement : les offres arriveront avec la version 1.0.</span>
 <span>Ce site n’utilise ni cookie ni traceur.</span></div>
 </div></footer>
 {'<script src="assets/site.js" defer></script>' if script else ''}
@@ -663,15 +665,53 @@ et chaque client suit ses propres caméras avec FluxLite.</p>
 <h2>Technologies</h2>
 <p>Python et PySide6 pour le logiciel, YOLO26 et RT-DETR pour la détection, YuNet et SFace pour les visages, OpenCV, PyTorch avec CUDA
 et OpenVINO pour les calculs. FluxLite est écrite en Kotlin avec Jetpack Compose.</p>
-<h2>Contact</h2>
-<p>Une question, une idée ou un problème ? Écrivez-nous sur <a href="{DEPOT_FLUX}/issues">la page des signalements GitHub</a>.</p>
+<h2>Logiciel libre et intelligence artificielle</h2>
+<p>Flux, FluxLite, Flux Remote, l’interface web et le relais sont des logiciels libres publiés par DMS Security sous licence
+<strong>GNU AGPL-3.0</strong> : le code est public sur GitHub. Ils ont été conçus et développés <strong>avec l’aide d’outils
+d’intelligence artificielle</strong> (assistant de programmation), sous la direction et la vérification de leur auteur. Les analyses
+d’images tournent sur le PC du client : aucune image n’est envoyée à un service d’IA.</p>
+<h2>Contact et feedback</h2>
+<p>Une question, une idée ou un problème ? Utilisez le bouton <strong>Feedback</strong> dans chaque programme, écrivez à
+<a href="mailto:dms.security.list@gmail.com">dms.security.list@gmail.com</a> ou ouvrez un ticket sur
+<a href="{DEPOT_FLUX}/issues">GitHub</a>.</p>
+</div></section>
+"""
+
+MENTIONS = f"""
+<section class="page-tete"><div class="conteneur">
+<h1>Mentions légales</h1>
+<p class="lede">Qui édite Flux, et selon quelles règles.</p>
+</div></section>
+<section class="section" style="padding-top:8px"><div class="conteneur prose">
+<h2 style="margin-top:0">Éditeur</h2>
+<p><strong>DMS Security</strong><br>Adresse : [à compléter]<br>Numéro d’entreprise (BCE) : [à compléter]<br>
+Contact : <a href="mailto:dms.security.list@gmail.com">dms.security.list@gmail.com</a></p>
+<h2>Hébergement</h2>
+<p>GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis (GitHub Pages).</p>
+<h2>Licence des logiciels</h2>
+<p>Flux, FluxLite, Flux Remote, l’interface web de Flux et le relais Flux sont des logiciels libres publiés sous la
+<a href="https://www.gnu.org/licenses/agpl-3.0.html">GNU Affero General Public License v3.0</a>, sans garantie. Le code source est public :
+<a href="{DEPOT_FLUX}">Flux</a>, <a href="https://github.com/Daoakashi/FluxLite">FluxLite</a>,
+<a href="https://github.com/Daoakashi/FluxRemote">Flux Remote</a>, <a href="https://github.com/Daoakashi/flux-web">site et relais</a>.
+Les noms « Flux », « FluxLite » et « Flux Remote » et le logo désignent les logiciels de DMS Security : une version modifiée et
+redistribuée par un tiers doit porter un autre nom.</p>
+<h2>Intelligence artificielle</h2>
+<p>Les logiciels et ce site ont été conçus et développés avec l’aide d’outils d’intelligence artificielle, sous la direction et la
+vérification de leur auteur. Flux utilise lui-même des modèles d’IA pour analyser les images, sur le PC du client, sans rien envoyer à un
+service externe.</p>
+<h2>Textes juridiques</h2>
+<p>Conditions de vente, conditions d’utilisation des applications, accord de sous-traitance RGPD, obligations des clients (loi caméras),
+modèles de registre et d’analyse d’impact, règlement européen sur l’IA : dossier
+<a href="{DEPOT_FLUX}/tree/main/juridique">juridique</a> du dépôt de Flux.</p>
+<h2>Droit applicable</h2>
+<p>Droit belge.</p>
 </div></section>
 """
 
 CONFIDENTIALITE = f"""
 <section class="page-tete"><div class="conteneur">
 <h1>Confidentialité</h1>
-<p class="lede">Ce que ce site, Flux et FluxLite font de vos données. Version du 11 octobre 2026.</p>
+<p class="lede">Ce que ce site, Flux et FluxLite font de vos données. Version du 18 octobre 2026. Éditeur : DMS Security.</p>
 </div></section>
 <section class="section" style="padding-top:8px"><div class="conteneur prose">
 <h2 style="margin-top:0">Ce site</h2>
@@ -693,6 +733,10 @@ Il voit seulement, le temps de la connexion, l’adresse IP de l’appareil et l
 historique de ces connexions. L’exploitant d’un PC Flux peut désactiver cet accès dans Flux.</p>
 <p>Depuis l’onglet Compte de l’application, vous pouvez exporter vos données et supprimer votre compte. Pour toute autre demande,
 adressez-vous au responsable de votre serveur Flux.</p>
+<h2>Feedback</h2>
+<p>Le bouton Feedback des programmes ouvre votre messagerie ou GitHub avec un message que vous relisez avant de l’envoyer : rien n’est envoyé
+automatiquement. Les messages reçus par mail (adresse, contenu, versions du programme et du système) servent seulement à vous répondre et à
+améliorer Flux, et sont conservés trois ans au plus après le dernier échange. Un ticket GitHub est public.</p>
 <h2>Vos droits</h2>
 <p>Vous disposez d’un droit d’accès, de rectification, d’effacement, de limitation, d’opposition et de portabilité. Vous pouvez saisir
 l’Autorité de protection des données (Belgique) ou la CNIL (France).</p>
@@ -718,6 +762,7 @@ PAGES = [
     ("nouveautes.html", "Nouveautés", "Historique des versions de Flux et de FluxLite.", NOUVEAUTES),
     ("a-propos.html", "À propos", "Flux, surveillance vidéo intelligente qui tourne sur votre propre ordinateur.", A_PROPOS),
     ("confidentialite.html", "Confidentialité", "Données personnelles, RGPD et confidentialité de Flux, FluxLite et de ce site.", CONFIDENTIALITE),
+    ("mentions-legales.html", "Mentions légales", "Éditeur, hébergement, licence AGPL-3.0 et usage de l’intelligence artificielle.", MENTIONS),
     ("404.html", "Page introuvable", "Cette page n’existe pas.", ERREUR),
 ]
 
@@ -732,7 +777,7 @@ for fichier, titre, desc, corps in PAGES:
     html = page(fichier, titre, desc, typo(corps))
     if fichier == "404.html":  # servie depuis n'importe quel chemin : adresses absolues
         html = html.replace('href="assets/', f'href="{BASE}assets/').replace('src="assets/', f'src="{BASE}assets/')
-        for f, _ in NAV + [("telecharger.html", ""), ("confidentialite.html", ""), ("guide.html#faq", ""),
+        for f, _ in NAV + [("telecharger.html", ""), ("confidentialite.html", ""), ("mentions-legales.html", ""), ("guide.html#faq", ""),
                            ("remote.html", "")]:
             html = html.replace(f'href="{f}"', f'href="{BASE}{f}"')
     with open(os.path.join(SORTIE, fichier), "w", encoding="utf-8") as f:
