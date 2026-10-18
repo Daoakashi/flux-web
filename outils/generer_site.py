@@ -670,6 +670,9 @@ et OpenVINO pour les calculs. FluxLite est écrite en Kotlin avec Jetpack Compos
 <strong>GNU AGPL-3.0</strong> : le code est public sur GitHub. Ils ont été conçus et développés <strong>avec l’aide d’outils
 d’intelligence artificielle</strong> (assistant de programmation), sous la direction et la vérification de leur auteur. Les analyses
 d’images tournent sur le PC du client : aucune image n’est envoyée à un service d’IA.</p>
+<p><strong>Crédits :</strong> conception, choix des fonctions, tests et validation par DMS Security. Code et textes écrits en partie
+avec l’assistant d’IA Claude (Anthropic), qui cède à l’utilisateur ses droits éventuels sur ce qu’il produit. La licence AGPL-3.0
+couvre l’apport humain ; les parties produites uniquement par l’IA peuvent ne pas être protégées par le droit d’auteur.</p>
 <h2>Contact et feedback</h2>
 <p>Une question, une idée ou un problème ? Utilisez le bouton <strong>Feedback</strong> dans chaque programme, écrivez à
 <a href="mailto:dms.security.list@gmail.com">dms.security.list@gmail.com</a> ou ouvrez un ticket sur
